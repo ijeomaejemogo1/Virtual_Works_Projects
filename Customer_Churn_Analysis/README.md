@@ -38,6 +38,10 @@ The analysis focused on the following areas:
 
 - Churn by Monthly Charges: Grouped customers into monthly charge ranges to investigate the relationship between subscription costs and churn.
 
+**Dashboard**
+
+An Excel dashboard was created to present the findings visually. It provides a summary of the analysis and makes it easier to compare churn patterns across different customer groups.
+
 **Key Findings**
 
 The analysis revealed the following:
@@ -61,10 +65,6 @@ Improve Early Customer Engagement: Introduce a better onboarding experience and 
 Encourage Longer-Term Contracts: Consider offering loyalty benefits, discounts or other incentives to encourage month-to-month customers to commit to longer subscription periods.
 
 Review Pricing and Payment Experience: Investigate customer concerns around higher monthly charges and review the payment experience, particularly for customers using manual payment methods.
-
-**Dashboard**
-
-An Excel dashboard was created to present the findings visually. It provides a summary of the analysis and makes it easier to compare churn patterns across different customer groups.
 
 **Conclusion and Key Learning**
 
