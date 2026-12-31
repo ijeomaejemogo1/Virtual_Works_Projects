@@ -6,7 +6,7 @@ The goal was to use data analysis to uncover patterns in customer behaviour and 
 
 The analysis was carried out using Microsoft Excel, with PivotTables and charts used to summarise and visualise the findings.
 
-Dataset Description
+**Dataset Description**
 
 The dataset contains 7,043 customer records and 18 columns, covering customer demographics, subscription details, payment information, service usage and churn status.
 
@@ -60,11 +60,11 @@ The analysis revealed the following:
 
 Based on the findings, the following actions could help improve customer retention:
 
-Improve Early Customer Engagement: Introduce a better onboarding experience and regular check-ins to support new customers, particularly during their first few months.
+- Improve Early Customer Engagement: Introduce a better onboarding experience and regular check-ins to support new customers, particularly during their first few months.
 
-Encourage Longer-Term Contracts: Consider offering loyalty benefits, discounts or other incentives to encourage month-to-month customers to commit to longer subscription periods.
+- Encourage Longer-Term Contracts: Consider offering loyalty benefits, discounts or other incentives to encourage month-to-month customers to commit to longer subscription periods.
 
-Review Pricing and Payment Experience: Investigate customer concerns around higher monthly charges and review the payment experience, particularly for customers using manual payment methods.
+- Review Pricing and Payment Experience: Investigate customer concerns around higher monthly charges and review the payment experience, particularly for customers using manual payment methods.
 
 **Conclusion and Key Learning**
 
