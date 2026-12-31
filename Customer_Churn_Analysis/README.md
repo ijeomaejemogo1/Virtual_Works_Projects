@@ -10,10 +10,6 @@ Dataset Description
 
 The dataset contains 7,043 customer records and 18 columns, covering customer demographics, subscription details, payment information, service usage and churn status.
 
-**Tools and Techniques Used**
-
-Tool: Microsoft Excel
-
 **Techniques and features:**
 
 - PivotTables for grouping and summarising customer data.
